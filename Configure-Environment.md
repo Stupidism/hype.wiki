@@ -1,1 +1,1 @@
-Configure Environment
+Since we're using [`nx`](https://nx.dev/react) to manage our repo, we have an `environments` folder under each app, like [lucas](https://github.com/Stupidism/hype/blob/master/apps/lucas/environments).
