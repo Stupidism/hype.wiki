@@ -14,12 +14,22 @@ export NX_CONTENTFUL_PROD_PREVIEW_ACCESS_TOKEN=<preview_access_token>
 
 Since we're using [`nx`](https://nx.dev/react) to manage our repo, it provides an `environments` folder under each app, like [lucas](https://github.com/Stupidism/hype/blob/master/apps/lucas/environments).
 
-- `environments/index.ts` entry file, it loads `environment.ts` and `environment.local.ts` in development mode and will be replaced by `environment.prod.ts` in production mode
-- `environments/environment.ts` default environment for development
-- `environments/environment.prod.ts` default environment for production
-- `environments/environment.local.ts` this is a special file that is not staged, you can create one in local by copying the content of `environments/environment.ts`
+- `environments/index.ts` entry file, 
+  - this is the entry file for the folder
+  - it loads `environment.ts` and `environment.local.ts` in development mode 
+  - it would be replaced by `environment.prod.ts` in production mode
+- `environments/environment.ts` 
+  - it's the default environment for development
+  - it contains `env variables` to protect sensitive info like tokens and secrets
+- `environments/environment.prod.ts` 
+  - it's the default environment for production
+  - it contains `env variables` to protect sensitive info like tokens and secrets
+- `environments/environment.local.ts` 
+  - this is a special file that is not staged
+  - you can create one in local by copying the content of `environments/environment.ts`
+  - you can replace the `env variables` in the file with the real values
 
-For sensitive information, we use env variables like `NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN` in the file 
+For sensitive information, we use env variables like `NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN`
 ```
 export const environment = {
   production: false,
