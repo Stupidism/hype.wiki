@@ -1,5 +1,38 @@
-Since we're using [`nx`](https://nx.dev/react) to manage our repo, we have an `environments` folder under each app, like [lucas](https://github.com/Stupidism/hype/blob/master/apps/lucas/environments).
+## Env Variables
+Just configure in your `~/.zshrc` or `~/.bashrc`:
 
+```
+# .zshrc
+
+# HYPE env variables start
+export NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN=<delivery_access_token>
+export NX_CONTENTFUL_PROD_PREVIEW_ACCESS_TOKEN=<preview_access_token>
+# HYPE env variables end
+```
+
+## Env Files
+
+Since we're using [`nx`](https://nx.dev/react) to manage our repo, it provides an `environments` folder under each app, like [lucas](https://github.com/Stupidism/hype/blob/master/apps/lucas/environments).
+
+- `environments/index.ts` entry file, it loads `environment.ts` and `environment.local.ts` in development mode and will be replaced by `environment.prod.ts` in production mode
+- `environments/environment.ts` default environment for development
+- `environments/environment.prod.ts` default environment for production
+- `environments/environment.local.ts` this is a special file that is not staged, you can create one in local by copying the content of `environments/environment.ts`
+
+For sensitive information, we use env variables like `NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN` in the file 
+```
+export const environment = {
+  production: false,
+  contentful: {
+    host: '//cdn.contentful.com',
+    accessToken: process.env.NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN,
+    space: 'mbwqgs5je33j',
+  },
+};
+```
+
+
+## Situations
 
 ### Development
 
@@ -7,3 +40,11 @@ Since we're using [`nx`](https://nx.dev/react) to manage our repo, we have an `e
 ### Production
 
 We use the [fileReplacement](https://nx.dev/web/api/node/builders/build#filereplacements) feature of `nx` to replace the env file with another in production env. E.g. you can find the configuration for lucas in [workspace.json](https://github.com/Stupidism/hype/blob/master/workspace.json#L18-L22)
+
+![image](https://user-images.githubusercontent.com/5801015/77839331-31161380-71ae-11ea-8800-6dc610f07a4e.png)
+
+#### Nextjs Export
+
+
+#### Netlify Deployment
+
