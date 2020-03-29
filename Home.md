@@ -23,5 +23,5 @@ apps/lucas/environments/environment.local.ts
 # replace process.env.XXX with real values
 npm start lucas
 ```
-If you don't know where to find these `real values` check [`Configure Environment`](./Configure-Environment) out
-
+If you don't know where to find these `real values` 
+- for `contentful`, check [`Manage Content`](./Manage-Content#developers) out
