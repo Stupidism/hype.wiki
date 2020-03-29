@@ -43,7 +43,6 @@ Same as [operators](#operators) above.
 export NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN=<delivery_access_token>
 export NX_CONTENTFUL_PROD_PREVIEW_ACCESS_TOKEN=<preview_access_token>
 # HYPE env variables end
-export NX
 ```
 
 or 
