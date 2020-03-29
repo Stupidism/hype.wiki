@@ -3,6 +3,8 @@ We use [contentful](https://www.contentful.com/) to manage as our CMS.
 ### Operators
 
 1. Get the invitation and register
+![image](https://user-images.githubusercontent.com/5801015/77839118-a1bc3080-71ac-11ea-97db-239bb53c8ba3.png)
+
 
 2. Find the `content_model` you want to manage in the `Content Type` tab
 ![image](https://user-images.githubusercontent.com/5801015/77838929-0d9d9980-71ab-11ea-8f18-25959a36d172.png)
@@ -21,6 +23,8 @@ Same as [operators](#operators) above.
 #### To develop
 
 1. Get the invitation and register
+![image](https://user-images.githubusercontent.com/5801015/77839118-a1bc3080-71ac-11ea-97db-239bb53c8ba3.png)
+
 
 
 2. Find the `delivery_access_token` or `preview_access_token` in contentful
