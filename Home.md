@@ -10,3 +10,18 @@ Welcome to the hype wiki!
 - [manage content](./Manage-Content#operators)
 
 ## Get Started
+
+```
+git clone git@github.com:Stupidism/hype.git
+cd hype && yarn
+```
+
+### Lucas
+```
+cp apps/lucas/environments/environment.ts apps/lucas/environments/environment.local.ts
+apps/lucas/environments/environment.local.ts
+# replace process.env.XXX with real values
+npm start lucas
+```
+If you don't know where to find these `real values` check [`Configure Environment`](./`Configure-Environment`) out
+
