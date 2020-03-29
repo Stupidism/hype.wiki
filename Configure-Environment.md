@@ -17,7 +17,12 @@ Since we're using [`nx`](https://nx.dev/react) to manage our repo, it provides a
 - `environments/index.ts` entry file, 
   - this is the entry file for the folder
   - it loads `environment.ts` and `environment.local.ts` in development mode 
-  - it would be replaced by `environment.prod.ts` in production mode
+  - it would be replaced by `environment.prod.ts` in production mode.  
+    We use the [fileReplacement](https://nx.dev/web/api/node/builders/build#filereplacements) feature of `nx` to replace the env file with another in production env.  
+    E.g. you can find the configuration for lucas in [workspace.json](https://github.com/Stupidism/hype/blob/master/workspace.json#L18-L22)
+
+![image](https://user-images.githubusercontent.com/5801015/77839331-31161380-71ae-11ea-8800-6dc610f07a4e.png)
+
 
 - `environments/environment.ts` 
   - it's the default environment for development
@@ -68,15 +73,10 @@ export const environment = {
 
 ### Development
 
+Configure [env variables](#envvariables) or [env files](#envfiles)
 
 ### Production
 
-We use the [fileReplacement](https://nx.dev/web/api/node/builders/build#filereplacements) feature of `nx` to replace the env file with another in production env. E.g. you can find the configuration for lucas in [workspace.json](https://github.com/Stupidism/hype/blob/master/workspace.json#L18-L22)
-
-![image](https://user-images.githubusercontent.com/5801015/77839331-31161380-71ae-11ea-8800-6dc610f07a4e.png)
-
-#### Nextjs Export
-
-
 #### Netlify Deployment
-
+Configure in the [`environment`](https://app.netlify.com/sites/lucas-hype/settings/deploys#environment) panel:
+![image](https://user-images.githubusercontent.com/5801015/77839894-b3ed9d00-71b3-11ea-9db6-06961d0e303a.png)
