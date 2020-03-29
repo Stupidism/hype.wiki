@@ -3,6 +3,8 @@ We use [contentful](https://www.contentful.com/) to manage as our CMS.
 ### Operators
 
 1. Get the invitation and register
+Ask your manager/colleague for invitation and you will get this:
+
 ![image](https://user-images.githubusercontent.com/5801015/77839118-a1bc3080-71ac-11ea-97db-239bb53c8ba3.png)
 
 
