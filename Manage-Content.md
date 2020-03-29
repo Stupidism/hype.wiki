@@ -35,6 +35,8 @@ Same as [operators](#operators) above.
 
 3. Configure it in your local `.zshrc` or `environment.local.ts`:
 
+> If you don't know what's `environment.local.ts`, click [here](./Configure-Environment)
+
 ```bash
 # .zshrc
 
