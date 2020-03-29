@@ -2,9 +2,11 @@ Welcome to the hype wiki!
 
 # Developers
 
-- [get started]()
-- [configure environment]()
-- [manage content]()
+- [get started](#getstarted)
+- [configure environment](./Configure-Environment)
+- [manage content](./Manage-Content#developers)
 
 # Operators
-- [manage content]()
+- [manage content](./Manage-Content#operators)
+
+## Get Started
