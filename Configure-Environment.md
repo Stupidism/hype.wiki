@@ -18,6 +18,7 @@ Since we're using [`nx`](https://nx.dev/react) to manage our repo, it provides a
   - this is the entry file for the folder
   - it loads `environment.ts` and `environment.local.ts` in development mode 
   - it would be replaced by `environment.prod.ts` in production mode
+
 - `environments/environment.ts` 
   - it's the default environment for development
   - it contains `env variables` to protect sensitive info like tokens and secrets
@@ -31,13 +32,15 @@ export const environment = {
   },
 };
 ```
+
 - `environments/environment.prod.ts` 
   - it's the default environment for production
   - it contains `env variables` to protect sensitive info like tokens and secrets
+
 - `environments/environment.local.ts` 
   - this is a special file that is not staged
   - you can create one in local by copying the content of `environments/environment.ts`
-  - you can replace the `env variables` in the file with the real values```
+  - you can replace the `env variables` in the file with the real values
 ```diff
 export const environment = {
 -  production: false,
