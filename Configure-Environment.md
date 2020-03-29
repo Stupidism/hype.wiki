@@ -21,15 +21,6 @@ Since we're using [`nx`](https://nx.dev/react) to manage our repo, it provides a
 - `environments/environment.ts` 
   - it's the default environment for development
   - it contains `env variables` to protect sensitive info like tokens and secrets
-- `environments/environment.prod.ts` 
-  - it's the default environment for production
-  - it contains `env variables` to protect sensitive info like tokens and secrets
-- `environments/environment.local.ts` 
-  - this is a special file that is not staged
-  - you can create one in local by copying the content of `environments/environment.ts`
-  - you can replace the `env variables` in the file with the real values
-
-For sensitive information, we use env variables like `NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN`
 ```
 export const environment = {
   production: false,
@@ -40,7 +31,35 @@ export const environment = {
   },
 };
 ```
-
+- `environments/environment.prod.ts` 
+  - it's the default environment for production
+  - it contains `env variables` to protect sensitive info like tokens and secrets
+- `environments/environment.local.ts` 
+  - this is a special file that is not staged
+  - you can create one in local by copying the content of `environments/environment.ts`
+  - you can replace the `env variables` in the file with the real values```
+```diff
+export const environment = {
+-  production: false,
+  contentful: {
+-   host: '//cdn.contentful.com',
+-    accessToken: process.env.NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN,
++    accessToken: '<delivery_access_token>',
+-    space: 'mbwqgs5je33j',
+  },
+};
+```
+  - you can customize the whole environment object as you want
+```diff
+export const environment = {
+  contentful: {
+-   host: '//cdn.contentful.com',
+-   accessToken: process.env.NX_CONTENTFUL_PROD_DELIVERY_ACCESS_TOKEN,
++   host: '//preview.contentful.com',
++   accessToken: '<preview_access_token>',
+  },
+};
+```
 
 ## Situations
 
