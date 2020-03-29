@@ -1,6 +1,24 @@
 We use [contentful](https://www.contentful.com/) to manage as our CMS.
 
+### Operators
+
+1. Get the invitation and register
+
+2. Find the `content_model` you want to manage in the `Content Type` tab
+![image](https://user-images.githubusercontent.com/5801015/77838929-0d9d9980-71ab-11ea-8f18-25959a36d172.png)
+
+3. Go to the `Content` tab and do what you want
+
+![image](https://user-images.githubusercontent.com/5801015/77838945-32920c80-71ab-11ea-8b8b-c9ddb29b33cf.png)
+
+
 ### Developers
+
+#### To manage
+
+Same as [operators](#operators) above.
+
+#### To develop
 
 1. Get the invitation and register
 
